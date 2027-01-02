@@ -28,6 +28,7 @@ Currently, I build Generative AI applications with LLM integration, RAG pipeline
 
 ## Selected Repositories
 
+- [llm-whitepapers-rag](https://github.com/shubhamch09/llm-whitepapers-rag) — RAG over the official whitepapers of 10 leading AI models: FastAPI, LangChain, ChromaDB, local LLM via Ollama, cited answers
 - [parking-booking-app](https://github.com/shubhamch09/parking-booking-app) — Parking slot booking backend: FastAPI, SQLAlchemy, Alembic, JWT/OTP auth, Razorpay payments
 - [Learning-LLD](https://github.com/shubhamch09/Learning-LLD) — Low-level design practice in Java and Python
 - [ScalerPractice](https://github.com/shubhamch09/ScalerPractice) — Data structures and algorithms practice
